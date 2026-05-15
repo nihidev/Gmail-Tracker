@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Gmail Open Tracker",
+  "version": "1.0",
+  "description": "Minimal Gmail open tracking extension",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://mail.google.com/*",
+    "http://localhost:8000/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
